@@ -1,0 +1,7 @@
+id,message,owner_decision,expected
+1,Do you deliver?,,Sales answers; no CSV change
+2,"I am Ravi. Order 10 red roses for 24 December 2027.",yes,Approved invoice; one new CSV row
+3,"I am Ravi. Order 10 red roses for 24 December 2027.",no,Declined; no new CSV row
+4,Owner: Write a Diwali flower promotion,,Marketing draft only
+5,Check team.log after the above tests,,Supervisor choices and worker actions recorded
+6,I want red roses,,Ask for missing details; no approval yet
